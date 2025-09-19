@@ -1,0 +1,57 @@
+/* Basic mobile-first styles for the Luxury Bus starter site */
+:root{
+  --brand:#0a2540; /* deep blue */
+  --accent:#b88b4a; /* gold accent */
+  --muted:#6b7280;
+  --container:1100px;
+  --radius:8px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;color:#111;margin:0}
+.container{max-width:var(--container);margin:0 auto;padding:0 1rem}
+.hidden{display:none}
+
+/* Header */
+.site-header{background:white;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+.logo{font-weight:700;color:var(--brand);text-decoration:none;font-size:1.125rem}
+.nav-toggle{background:none;border:1px solid #ddd;padding:0.5rem 0.75rem;border-radius:6px}
+.main-nav{display:none}
+.main-nav a{margin-left:1rem;text-decoration:none;color:var(--brand)}
+
+/* Hero */
+.hero{background:linear-gradient(120deg, rgba(10,37,64,0.8), rgba(184,139,74,0.6)), url('../images/hero.jpg') center/cover no-repeat;color:white;padding:3rem 0}
+.hero-inner{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center}
+.hero-copy h1{font-size:1.75rem;margin:0 0 0.5rem}
+.btn-primary{background:var(--accent);color:white;padding:0.8rem 1rem;border-radius:8px;text-decoration:none;display:inline-block}
+.hero-image{height:180px;background:url('../images/bus1.jpg') center/cover;border-radius:8px}
+
+/* Sections */
+.services h2,.fleet h2,.testimonials h2,.contact h2{font-size:1.25rem}
+.grid{display:grid;gap:1rem}
+.grid-3{grid-template-columns:1fr;}
+.card{background:white;padding:1rem;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+
+.fleet-item img{width:100%;height:180px;object-fit:cover;border-radius:6px}
+
+/* Footer */
+.site-footer{background:#f8f9fb;padding:1rem 0;border-top:1px solid #eee}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.site-footer a{color:var(--brand);text-decoration:none}
+
+/* Responsive rules */
+@media(min-width:700px){
+  .main-nav{display:flex;align-items:center}
+  .nav-toggle{display:none}
+  .hero-inner{grid-template-columns:1fr 1fr;padding:2rem 0}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+}
+
+/* small utilities */
+.grid{gap:1rem}
+.card h3{margin-top:0}
+label{display:block;margin-top:0.75rem}
+input,textarea{width:100%;padding:0.5rem;border:1px solid #ddd;border-radius:6px}
+button{cursor:pointer}
+#form-status{margin-top:0.75rem;color:var(--muted)}

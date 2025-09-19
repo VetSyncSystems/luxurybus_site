@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Luxury Bus — Premium Coach Hire</title>
+    <meta name="description" content="Luxury Bus provides premium coach hire for weddings, corporate events, and tours. Comfortable, reliable, and professional service." />
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">LuxuryBus</a>
+        <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false">Menu</button>
+        <nav id="main-nav" class="main-nav" aria-label="Primary">
+          <a href="#fleet">Fleet</a>
+          <a href="#services">Services</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact" class="btn-primary">Book</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Travel in comfort and style</h1>
+            <p>Premium coach hire for weddings, corporate events, group travel and private tours.</p>
+            <a href="#contact" class="btn-primary">Request a quote</a>
+          </div>
+          <div class="hero-image" role="img" aria-label="Luxury coach parked with scenic background"></div>
+        </div>
+      </section>
+
+      <section id="services" class="services container">
+        <h2>Why choose LuxuryBus?</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>Comfort</h3>
+            <p>Premium seating, Wi‑Fi, climate control and onboard amenities.</p>
+          </article>
+          <article class="card">
+            <h3>Professional drivers</h3>
+            <p>Experienced, licensed drivers with excellent safety records.</p>
+          </article>
+          <article class="card">
+            <h3>Flexible bookings</h3>
+            <p>Hourly, daily or long-distance hires with custom itineraries.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="fleet" class="fleet container">
+        <h2>Our fleet</h2>
+        <div class="grid grid-3">
+          <figure class="fleet-item">
+            <img src="images/bus1.jpg" alt="Luxury coach model A front view">
+            <figcaption>Model A — 50 seats</figcaption>
+          </figure>
+          <figure class="fleet-item">
+            <img src="images/bus2.jpg" alt="Luxury coach model B interior">
+            <figcaption>Model B — 40 seats</figcaption>
+          </figure>
+          <figure class="fleet-item">
+            <img src="images/bus3.jpg" alt="Luxury coach model C on the road">
+            <figcaption>Model C — 30 seats</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="testimonials" class="testimonials container">
+        <h2>What our customers say</h2>
+        <blockquote>
+          "Excellent service and very comfortable coaches — our wedding guests loved the ride." — Sarah P.
+        </blockquote>
+      </section>
+
+      <section id="contact" class="contact container">
+        <h2>Request a quote</h2>
+        <!-- Netlify-friendly form: name it, include hidden input for bot protection if needed -->
+        <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="booking-form">
+          <input type="hidden" name="form-name" value="booking">
+          <p class="hidden"><label>Don’t fill this out if you're human: <input name="bot-field"></label></p>
+
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required>
+
+          <label for="details">Trip details</label>
+          <textarea id="details" name="details" rows="4"></textarea>
+
+          <button type="submit" class="btn-primary">Send request</button>
+          <div id="form-status" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Luxury Bus</strong>
+          <address>123 Luxury Ave, City</address>
+        </div>
+        <div>
+          <a href="tel:+1234567890">+1 234 567 890</a>
+          <a href="mailto:info@luxurybus.example">info@luxurybus.example</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
